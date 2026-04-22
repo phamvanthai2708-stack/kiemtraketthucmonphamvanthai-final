@@ -10,7 +10,8 @@ class Category extends Model
     /** @use HasFactory<\Database\Factories\CategoryFactory> */
     use HasFactory;
 
-    protected $fillable = ['name'];
+    protected $table = 'type_products';
+    protected $fillable = ['name', 'description', 'image'];
 
     public function foods()
     {
