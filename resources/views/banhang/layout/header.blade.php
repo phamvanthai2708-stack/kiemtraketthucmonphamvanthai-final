@@ -24,7 +24,7 @@
     <div class="header-body">
         <div class="container beta-relative">
             <div class="pull-left">
-                <a href="{{ route('trangchu') }}" id="logo"><img src="assets/dest/images/logo-cake.png" width="200px" alt=""></a>
+                <a href="{{ route('trangchu') }}" id="logo"><img src="image/logo-snack.png" width="200px" alt="Ăn Vặt Ngon"></a>
             </div>
             <div class="pull-right beta-components space-left ov">
                 <div class="space10">&nbsp;</div>
@@ -33,6 +33,18 @@
                         <input type="text" value="" name="key" id="s" placeholder="Nhập từ khóa..." />
                         <button class="fa fa-search" type="submit" id="searchsubmit"></button>
                     </form>
+                </div>
+
+                <div class="beta-comp">
+                    <div class="wishlist" style="display:inline-block; margin-right: 20px;">
+                        <a href="{{ route('wishlist.get') }}" style="color:inherit; text-decoration:none;">
+                            <i class="fa fa-heart" style="color: #e44d26;"></i> 
+                            Yêu thích 
+                            @if(session('wishlist'))
+                                ({{ count(session('wishlist')) }})
+                            @endif
+                        </a>
+                    </div>
                 </div>
 
                 <div class="beta-comp">

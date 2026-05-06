@@ -4,7 +4,7 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">User <small style="color: #718096; font-size: 60%;">Add</small></h1>
+                <h1 class="page-header">Người dùng <small style="color: #718096; font-size: 60%;">Thêm mới</small></h1>
             </div>
             
             <div class="col-lg-12">
@@ -23,7 +23,7 @@
                         <form action="{{ route('admin.postUserAdd') }}" method="POST">
                             @csrf
                             <div class="form-group">
-                                <label>Full Name</label>
+                                <label>Họ tên</label>
                                 <input class="form-control" name="full_name" required />
                             </div>
                             <div class="form-group">
@@ -31,27 +31,27 @@
                                 <input type="email" class="form-control" name="email" required />
                             </div>
                             <div class="form-group">
-                                <label>Password</label>
+                                <label>Mật khẩu</label>
                                 <input type="password" class="form-control" name="password" required />
                             </div>
                             <div class="form-group">
-                                <label>Phone</label>
+                                <label>Số điện thoại</label>
                                 <input class="form-control" name="phone" />
                             </div>
                             <div class="form-group">
-                                <label>Address</label>
+                                <label>Địa chỉ</label>
                                 <input class="form-control" name="address" />
                             </div>
                             <div class="form-group">
-                                <label>Level</label>
+                                <label>Quyền hạn</label>
                                 <select class="form-control" name="level">
-                                    <option value="3">Customer (3)</option>
-                                    <option value="2">Staff (2)</option>
-                                    <option value="1">Admin (1)</option>
+                                    <option value="3">Khách hàng (3)</option>
+                                    <option value="2">Nhân viên (2)</option>
+                                    <option value="1">Quản trị viên (1)</option>
                                 </select>
                             </div>
-                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Add User</button>
-                            <a href="{{ route('admin.getUserList') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Cancel</a>
+                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Thêm người dùng</button>
+                            <a href="{{ route('admin.getUserList') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Hủy bỏ</a>
                         </form>
                     </div>
                 </div>

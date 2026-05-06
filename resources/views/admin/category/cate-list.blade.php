@@ -7,7 +7,7 @@
             <div class="page-title-box">
                 <h4>Quản lý danh mục sản phẩm</h4>
                 <div class="breadcrumb">
-                    <span style="color: #999;">Dashboard</span> 
+                    <span style="color: #999;">Tổng quan</span> 
                     <span style="color: #ccc; margin: 0 8px;">></span> 
                     <span style="color: #666;">Danh mục sản phẩm</span>
                 </div>

@@ -30,7 +30,7 @@
                             <div class="contact-info">
                                 <i class="fa fa-map-marker"></i>
                                 <p>90-92 Lê Thị Riêng, Bến Thành, Quận 1 - Phone: 0163 296 7751</p>
-                                <p>Chúng tôi luôn sẵn sàng phục vụ bạn với những sản phẩm chất lượng nhất.</p>
+                                <p>Thiên đường đồ ăn vặt sạch, ngon và đa dạng. Chúng tôi luôn sẵn sàng phục vụ bạn với những món ăn vặt hot nhất thị trường.</p>
                             </div>
                         </div>
                     </div>

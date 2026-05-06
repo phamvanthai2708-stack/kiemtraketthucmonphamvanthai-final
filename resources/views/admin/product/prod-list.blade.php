@@ -4,12 +4,12 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Product <small style="color: #718096; font-size: 60%;">List</small></h1>
+                <h1 class="page-header">Sản phẩm <small style="color: #718096; font-size: 60%;">Danh sách</small></h1>
             </div>
             
             <div class="col-lg-12 mb-3" style="margin-bottom: 20px;">
                 <a href="{{ route('admin.getProductAdd') }}" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px; padding: 10px 20px; font-weight: 600; box-shadow: 0 4px 6px rgba(42, 82, 152, 0.3);">
-                    <i class="fa fa-plus"></i> Add New Product
+                    <i class="fa fa-plus"></i> Thêm sản phẩm mới
                 </a>
             </div>
 
@@ -26,12 +26,12 @@
                         <thead>
                             <tr align="center">
                                 <th>ID</th>
-                                <th>Name</th>
-                                <th>Category</th>
-                                <th>Price</th>
-                                <th>Promo Price</th>
-                                <th>New</th>
-                                <th>Actions</th>
+                                <th>Tên</th>
+                                <th>Danh mục</th>
+                                <th>Giá gốc</th>
+                                <th>Giá khuyến mãi</th>
+                                <th>Mới</th>
+                                <th>Hành động</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -42,10 +42,10 @@
                                 <td>{{ $product->product_type->name ?? 'N/A' }}</td>
                                 <td>{{ number_format($product->unit_price) }}đ</td>
                                 <td>{{ number_format($product->promotion_price) }}đ</td>
-                                <td>{{ $product->new == 1 ? 'Yes' : 'No' }}</td>
+                                <td>{{ $product->new == 1 ? 'Có' : 'Không' }}</td>
                                 <td class="center">
-                                    <a href="{{ route('admin.getProductEdit', $product->id) }}" class="btn btn-custom btn-edit"><i class="fa fa-pencil"></i> Edit</a>
-                                    <a href="{{ route('admin.getProductDelete', $product->id) }}" class="btn btn-custom btn-delete" onclick="return confirm('Are you sure you want to delete this product?');"><i class="fa fa-trash-o"></i> Delete</a>
+                                    <a href="{{ route('admin.getProductEdit', $product->id) }}" class="btn btn-custom btn-edit"><i class="fa fa-pencil"></i> Sửa</a>
+                                    <a href="{{ route('admin.getProductDelete', $product->id) }}" class="btn btn-custom btn-delete" onclick="return confirm('Bạn có chắc chắn muốn xóa sản phẩm này?');"><i class="fa fa-trash-o"></i> Xóa</a>
                                 </td>
                             </tr>
                             @endforeach

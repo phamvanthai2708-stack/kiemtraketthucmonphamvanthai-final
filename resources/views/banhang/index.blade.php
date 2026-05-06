@@ -60,6 +60,7 @@
                                     </div>
                                     <div class="single-item-caption" style="margin-top:10px;">
                                         <a class="add-to-cart pull-left" href="{{route('addToCart', $new->id)}}" title="Thêm vào giỏ hàng"><i class="fa fa-shopping-cart"></i></a>
+                                        <a class="add-to-cart pull-left" href="{{route('wishlist.add', $new->id)}}" title="Yêu thích" style="margin-left:5px;"><i class="fa fa-heart"></i></a>
                                         <a class="beta-btn primary" href="{{route('chitietsanpham', $new->id)}}">Chi tiết <i class="fa fa-chevron-right"></i></a>
                                         <div class="clearfix"></div>
                                     </div>
@@ -95,6 +96,7 @@
                                     </div>
                                     <div class="single-item-caption" style="margin-top:10px;">
                                         <a class="add-to-cart pull-left" href="{{route('addToCart', $spkm->id)}}" title="Thêm vào giỏ hàng"><i class="fa fa-shopping-cart"></i></a>
+                                        <a class="add-to-cart pull-left" href="{{route('wishlist.add', $spkm->id)}}" title="Yêu thích" style="margin-left:5px;"><i class="fa fa-heart"></i></a>
                                         <a class="beta-btn primary" href="{{route('chitietsanpham', $spkm->id)}}">Chi tiết <i class="fa fa-chevron-right"></i></a>
                                         <div class="clearfix"></div>
                                     </div>
@@ -128,6 +130,7 @@
                                     </div>
                                     <div class="single-item-caption" style="margin-top:10px;">
                                         <a class="add-to-cart pull-left" href="{{route('addToCart', $spdn->id)}}" title="Thêm vào giỏ hàng"><i class="fa fa-shopping-cart"></i></a>
+                                        <a class="add-to-cart pull-left" href="{{route('wishlist.add', $spdn->id)}}" title="Yêu thích" style="margin-left:5px;"><i class="fa fa-heart"></i></a>
                                         <a class="beta-btn primary" href="{{route('chitietsanpham', $spdn->id)}}">Chi tiết <i class="fa fa-chevron-right"></i></a>
                                         <div class="clearfix"></div>
                                     </div>

@@ -4,7 +4,7 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Contacts <small style="color: #718096; font-size: 60%;">List</small></h1>
+                <h1 class="page-header">Liên hệ <small style="color: #718096; font-size: 60%;">Danh sách</small></h1>
             </div>
 
             <div class="col-lg-12">
@@ -20,11 +20,11 @@
                         <thead>
                             <tr align="center">
                                 <th>ID</th>
-                                <th>Name</th>
+                                <th>Họ tên</th>
                                 <th>Email</th>
-                                <th>Message</th>
-                                <th>Status</th>
-                                <th>Actions</th>
+                                <th>Tin nhắn</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -42,7 +42,7 @@
                                     @endif
                                 </td>
                                 <td class="center">
-                                    <a href="{{ route('admin.contact.reply', $contact->id) }}" class="btn btn-custom btn-edit"><i class="fa fa-reply"></i> Reply</a>
+                                    <a href="{{ route('admin.contact.reply', $contact->id) }}" class="btn btn-custom btn-edit"><i class="fa fa-reply"></i> Phản hồi</a>
                                 </td>
                             </tr>
                             @endforeach

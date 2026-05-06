@@ -64,6 +64,17 @@ class PageController extends Controller
         foreach($cart as $item){
             $totalPrice += $item['price'];
         }
+
+        // Áp dụng mã giảm giá
+        if(session('coupon')){
+            $totalPrice -= ($totalPrice * session('coupon.discount'));
+        }
+
+        // Áp dụng phí vận chuyển
+        if($totalPrice < 500000){
+            $totalPrice += 30000;
+        }
+
         $bill->total = $totalPrice;
         $bill->payment = $req->payment_method;
         $bill->note = $req->notes ?? '';
@@ -95,6 +106,7 @@ class PageController extends Controller
         }
 
         session()->forget('cart');
+        session()->forget('coupon');
         return redirect()->back()->with('success', 'Đặt hàng thành công. Chúng tôi sẽ liên hệ lại sớm nhất.');
     }
 

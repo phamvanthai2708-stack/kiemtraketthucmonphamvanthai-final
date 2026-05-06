@@ -4,7 +4,7 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">User <small style="color: #718096; font-size: 60%;">Edit</small></h1>
+                <h1 class="page-header">Người dùng <small style="color: #718096; font-size: 60%;">Chỉnh sửa</small></h1>
             </div>
             
             <div class="col-lg-12">
@@ -22,7 +22,7 @@
                         <form action="{{ route('admin.postUserEdit', $user->id) }}" method="POST">
                             @csrf
                             <div class="form-group">
-                                <label>Full Name</label>
+                                <label>Họ tên</label>
                                 <input class="form-control" name="full_name" value="{{ $user->full_name }}" required />
                             </div>
                             <div class="form-group">
@@ -30,27 +30,27 @@
                                 <input type="email" class="form-control" name="email" value="{{ $user->email }}" required />
                             </div>
                             <div class="form-group">
-                                <label>Password (Leave blank to keep current)</label>
+                                <label>Mật khẩu (Để trống nếu không muốn thay đổi)</label>
                                 <input type="password" class="form-control" name="password" />
                             </div>
                             <div class="form-group">
-                                <label>Phone</label>
+                                <label>Số điện thoại</label>
                                 <input class="form-control" name="phone" value="{{ $user->phone }}" />
                             </div>
                             <div class="form-group">
-                                <label>Address</label>
+                                <label>Địa chỉ</label>
                                 <input class="form-control" name="address" value="{{ $user->address }}" />
                             </div>
                             <div class="form-group">
-                                <label>Level</label>
+                                <label>Quyền hạn</label>
                                 <select class="form-control" name="level">
-                                    <option value="3" {{ $user->level == 3 ? 'selected' : '' }}>Customer (3)</option>
-                                    <option value="2" {{ $user->level == 2 ? 'selected' : '' }}>Staff (2)</option>
-                                    <option value="1" {{ $user->level == 1 ? 'selected' : '' }}>Admin (1)</option>
+                                    <option value="3" {{ $user->level == 3 ? 'selected' : '' }}>Khách hàng (3)</option>
+                                    <option value="2" {{ $user->level == 2 ? 'selected' : '' }}>Nhân viên (2)</option>
+                                    <option value="1" {{ $user->level == 1 ? 'selected' : '' }}>Quản trị viên (1)</option>
                                 </select>
                             </div>
-                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Update User</button>
-                            <a href="{{ route('admin.getUserList') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Cancel</a>
+                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Cập nhật người dùng</button>
+                            <a href="{{ route('admin.getUserList') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Hủy bỏ</a>
                         </form>
                     </div>
                 </div>

@@ -4,12 +4,12 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">User <small style="color: #718096; font-size: 60%;">List</small></h1>
+                <h1 class="page-header">Người dùng <small style="color: #718096; font-size: 60%;">Danh sách</small></h1>
             </div>
             
             <div class="col-lg-12 mb-3" style="margin-bottom: 20px;">
                 <a href="{{ route('admin.getUserAdd') }}" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px; padding: 10px 20px; font-weight: 600; box-shadow: 0 4px 6px rgba(42, 82, 152, 0.3);">
-                    <i class="fa fa-plus"></i> Add New User
+                    <i class="fa fa-plus"></i> Thêm người dùng mới
                 </a>
             </div>
 
@@ -26,11 +26,11 @@
                         <thead>
                             <tr align="center">
                                 <th>ID</th>
-                                <th>Full Name</th>
+                                <th>Họ tên</th>
                                 <th>Email</th>
-                                <th>Phone</th>
-                                <th>Level</th>
-                                <th>Actions</th>
+                                <th>Số điện thoại</th>
+                                <th>Quyền hạn</th>
+                                <th>Hành động</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -41,14 +41,14 @@
                                 <td>{{ $user->email }}</td>
                                 <td>{{ $user->phone }}</td>
                                 <td>
-                                    @if($user->level == 1) <span class="label label-danger">Admin</span>
-                                    @elseif($user->level == 2) <span class="label label-warning">Staff</span>
-                                    @else <span class="label label-success">Customer</span>
+                                    @if($user->level == 1) <span class="label label-danger">Quản trị viên</span>
+                                    @elseif($user->level == 2) <span class="label label-warning">Nhân viên</span>
+                                    @else <span class="label label-success">Khách hàng</span>
                                     @endif
                                 </td>
                                 <td class="center">
-                                    <a href="{{ route('admin.getUserEdit', $user->id) }}" class="btn btn-custom btn-edit"><i class="fa fa-pencil"></i> Edit</a>
-                                    <a href="{{ route('admin.getUserDelete', $user->id) }}" class="btn btn-custom btn-delete" onclick="return confirm('Are you sure you want to delete this user?');"><i class="fa fa-trash-o"></i> Delete</a>
+                                    <a href="{{ route('admin.getUserEdit', $user->id) }}" class="btn btn-custom btn-edit"><i class="fa fa-pencil"></i> Sửa</a>
+                                    <a href="{{ route('admin.getUserDelete', $user->id) }}" class="btn btn-custom btn-delete" onclick="return confirm('Bạn có chắc chắn muốn xóa người dùng này?');"><i class="fa fa-trash-o"></i> Xóa</a>
                                 </td>
                             </tr>
                             @endforeach

@@ -3,7 +3,7 @@
         <div class="brand-icon">AD</div>
         <div class="brand-text">
             <h4>Hệ Thống Quản Trị</h4>
-            <p>Admin Panel</p>
+            <p>Bảng Điều Khiển</p>
         </div>
     </div>
 
@@ -11,7 +11,7 @@
         <div class="menu-label">Menu chính</div>
         <ul>
             <li class="{{ Request::is('admin/dashboard*') ? 'active' : '' }}">
-                <a href="#"><i class="fa fa-th-large"></i> Dashboard</a>
+                <a href="#"><i class="fa fa-th-large"></i> Tổng quan</a>
             </li>
         </ul>
 
@@ -44,7 +44,7 @@
                 <a href="{{ route('admin.slide.list') }}"><i class="fa fa-image"></i> Slide Banner <i class="fa fa-chevron-down pull-right" style="font-size: 10px; margin-top: 5px;"></i></a>
             </li>
             <li class="{{ Request::is('admin/contact*') ? 'active' : '' }}">
-                <a href="{{ route('admin.contact.list') }}"><i class="fa fa-envelope"></i> Slide Liên Hệ <i class="fa fa-chevron-down pull-right" style="font-size: 10px; margin-top: 5px;"></i></a>
+                <a href="{{ route('admin.contact.list') }}"><i class="fa fa-envelope"></i> Liên Hệ <i class="fa fa-chevron-down pull-right" style="font-size: 10px; margin-top: 5px;"></i></a>
             </li>
             <li>
                 <a href="{{ route('trangchu') }}" target="_blank"><i class="fa fa-external-link"></i> Xem Trang Chủ <i class="fa fa-external-link pull-right" style="font-size: 10px; margin-top: 5px;"></i></a>

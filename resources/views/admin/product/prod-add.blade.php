@@ -4,7 +4,7 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Product <small style="color: #718096; font-size: 60%;">Add</small></h1>
+                <h1 class="page-header">Sản phẩm <small style="color: #718096; font-size: 60%;">Thêm mới</small></h1>
             </div>
             
             <div class="col-lg-12">
@@ -23,11 +23,11 @@
                         <form action="{{ route('admin.postProductAdd') }}" method="POST">
                             @csrf
                             <div class="form-group">
-                                <label>Name</label>
+                                <label>Tên sản phẩm</label>
                                 <input class="form-control" name="name" required />
                             </div>
                             <div class="form-group">
-                                <label>Category</label>
+                                <label>Danh mục</label>
                                 <select class="form-control" name="id_type">
                                     @foreach($cates as $cate)
                                         <option value="{{ $cate->id }}">{{ $cate->name }}</option>
@@ -35,31 +35,31 @@
                                 </select>
                             </div>
                             <div class="form-group">
-                                <label>Description</label>
+                                <label>Mô tả</label>
                                 <textarea class="form-control" rows="3" name="description"></textarea>
                             </div>
                             <div class="form-group">
-                                <label>Unit Price</label>
+                                <label>Giá gốc</label>
                                 <input type="number" class="form-control" name="unit_price" required />
                             </div>
                             <div class="form-group">
-                                <label>Promotion Price</label>
+                                <label>Giá khuyến mãi</label>
                                 <input type="number" class="form-control" name="promotion_price" value="0" />
                             </div>
                             <div class="form-group">
-                                <label>Unit (cái/hộp/...)</label>
+                                <label>Đơn vị (cái/hộp/...)</label>
                                 <input class="form-control" name="unit" value="hộp" />
                             </div>
                             <div class="form-group">
-                                <label>New (1=Yes, 0=No)</label>
+                                <label>Mới (1=Có, 0=Không)</label>
                                 <input type="number" class="form-control" name="new" value="0" min="0" max="1" />
                             </div>
                             <div class="form-group">
-                                <label>Image</label>
+                                <label>Hình ảnh</label>
                                 <input class="form-control" name="image" />
                             </div>
-                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Add Product</button>
-                            <a href="{{ route('admin.getProductList') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Cancel</a>
+                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Thêm sản phẩm</button>
+                            <a href="{{ route('admin.getProductList') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Hủy bỏ</a>
                         </form>
                     </div>
                 </div>

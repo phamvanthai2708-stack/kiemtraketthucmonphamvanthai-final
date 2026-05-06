@@ -102,18 +102,35 @@
                                 <div class="clearfix"></div>
                             </div>
                             <div class="your-order-item">
-                                <div class="pull-left"><p class="your-order-f18">Tổng số lượng:</p></div>
-                                <div class="pull-right"><h5 class="color-black">{{ $totalQty }} sản phẩm</h5></div>
+                                <div class="pull-left"><p class="your-order-f18">Tạm tính:</p></div>
+                                <div class="pull-right"><h5 class="color-black">{{ number_format($totalPrice) }} đ</h5></div>
                                 <div class="clearfix"></div>
                             </div>
+                            @if(session('coupon'))
+                            <div class="your-order-item">
+                                <div class="pull-left"><p class="your-order-f18">Giảm giá ({{ session('coupon.code') }}):</p></div>
+                                <div class="pull-right"><h5 style="color: green;">- {{ number_format($totalPrice * session('coupon.discount')) }} đ</h5></div>
+                                <div class="clearfix"></div>
+                            </div>
+                            @php $totalPrice -= ($totalPrice * session('coupon.discount')); @endphp
+                            @endif
                             <div class="your-order-item">
                                 <div class="pull-left"><p class="your-order-f18">Phí vận chuyển:</p></div>
-                                <div class="pull-right"><h5 class="color-black">Miễn phí</h5></div>
+                                <div class="pull-right">
+                                    <h5 class="color-black">
+                                        @if($totalPrice >= 500000)
+                                            Miễn phí
+                                        @else
+                                            30,000 đ
+                                            @php $totalPrice += 30000; @endphp
+                                        @endif
+                                    </h5>
+                                </div>
                                 <div class="clearfix"></div>
                             </div>
                             <div class="your-order-item">
                                 <div class="pull-left"><p class="your-order-f18">Tổng tiền:</p></div>
-                                <div class="pull-right"><h5 style="color:#e44d26;">{{ number_format($totalPrice) }} đồng</h5></div>
+                                <div class="pull-right"><h5 style="color:#e44d26; font-size: 22px;">{{ number_format($totalPrice) }} đồng</h5></div>
                                 <div class="clearfix"></div>
                             </div>
                         </div>

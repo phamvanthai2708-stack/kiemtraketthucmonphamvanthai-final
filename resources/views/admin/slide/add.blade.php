@@ -4,7 +4,7 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Slide <small style="color: #718096; font-size: 60%;">Add</small></h1>
+                <h1 class="page-header">Slide <small style="color: #718096; font-size: 60%;">Thêm mới</small></h1>
             </div>
             
             <div class="col-lg-12">
@@ -22,15 +22,15 @@
                         <form action="{{ route('admin.slide.postAdd') }}" method="POST">
                             @csrf
                             <div class="form-group">
-                                <label>Image File Name (in source/image/slide/)</label>
+                                <label>Tên file hình ảnh (trong thư mục source/image/slide/)</label>
                                 <input class="form-control" name="image" required />
                             </div>
                             <div class="form-group">
-                                <label>Link</label>
+                                <label>Đường dẫn (Link)</label>
                                 <input class="form-control" name="link" />
                             </div>
-                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Add Slide</button>
-                            <a href="{{ route('admin.slide.list') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Cancel</a>
+                            <button type="submit" class="btn btn-primary" style="background: #2a5298; border: none; border-radius: 8px;">Thêm slide</button>
+                            <a href="{{ route('admin.slide.list') }}" class="btn btn-default" style="border-radius: 8px; float: right;">Hủy bỏ</a>
                         </form>
                     </div>
                 </div>

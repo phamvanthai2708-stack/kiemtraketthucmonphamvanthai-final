@@ -71,6 +71,7 @@
                                 <option value="5">5</option>
                             </select>
                             <a class="add-to-cart" href="{{route('addToCart', $sanpham->id)}}" title="Thêm vào giỏ hàng"><i class="fa fa-shopping-cart"></i></a>
+                            <a class="add-to-cart" href="{{route('wishlist.add', $sanpham->id)}}" title="Yêu thích" style="margin-left:5px;"><i class="fa fa-heart"></i></a>
                             <div class="clearfix"></div>
                         </div>
                     </div>

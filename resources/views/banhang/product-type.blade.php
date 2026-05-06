@@ -58,6 +58,7 @@
 									</div>
 									<div class="single-item-caption" style="margin-top:10px;">
 										<a class="add-to-cart pull-left" href="{{ route('addToCart', $sp->id) }}" title="Thêm vào giỏ hàng"><i class="fa fa-shopping-cart"></i></a>
+										<a class="add-to-cart pull-left" href="{{ route('wishlist.add', $sp->id) }}" title="Yêu thích" style="margin-left:5px;"><i class="fa fa-heart"></i></a>
 										<a class="beta-btn primary" href="{{ route('chitietsanpham', $sp->id) }}">Chi tiết <i class="fa fa-chevron-right"></i></a>
 										<div class="clearfix"></div>
 									</div>
